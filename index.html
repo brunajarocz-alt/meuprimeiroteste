@@ -1,104 +1,107 @@
-<!DOCTYPE html>
-<html lang="pt-BR">
+<html lang=”pt-BR”>
 
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="styles.css">
-    <title>Cafehaus</title>
-</head>
+<header>
+    <div class="logo">
+        <img src=logo.png>
+    </div>
 
-<body>
-    <header>
-        <div class="logo">
-            <img src="https://cafehaus.com.br/images/web/logo-topo-rodape.png" alt="Logo Cafehaus">
+    <nav>
+        <a href="#">Início</a>
+        <a href="#">Serviços</a>
+        <a href="#">Sobre Nós</a>
+    </nav>
+
+    <a herf="#" class="bnt-contato">Contato</a>
+
+</header>
+
+<main>
+    <section class="Inicio">
+        <h1>Cuidamos do seu melhor amigo com carinho e dedicação.</h1>
+        <p>Banho, tosa e cuidados especiais para deixar seu pet sempre feliz e saudável.</p>
+        <a herf="#" class="bnt-Agendar horário">Agendar horário</a>
+        <a herf="#" class="bnt-Falar no WhatsApp">Falar no WhatsApp</a>
+        <div class="pets">
+            <img scr=pets-principal.png>
         </div>
+    </section>
 
-        <button class="btn-abrir" id="btn-abrir" aria-label="Abrir menu">&#9776;</button>
+    <section>
+        <h1>Nossos Serviços</h1>
+        <div class="Tosa">
+            <p>Tosa</p>
+            <p>Tosa higiênica ou completa com acabamento especial.</p>
+            <p>A PARTIR DE</p>
+            <p>R$ 100,00</p>
+        </div>
+        <div class="Banho">
+            <p>Banho</p>
+            <p>Limpeza completa com produtos de qualidade.</p>
+            <p>A PARTIR DE</p>
+            <p>R$60,00</p>
+        </div>
+        <div class="Hidratação">
+            <p>Hidratação</p>
+            <p>Hidratação profunda para pelos mais saudáveis.</p>
+            <p>A PARTIR DE</p>
+            <p>R$40,00</p>
+        </div>
+        <div class="Corte de unhas">
+            <p>Corte de unhas</p>
+            <p>Unhas aparadas com segurança e cuidado.</p>
+            <p>A PARTIR DE</p>
+            <p>R$20,00</p>
+        </div>
+    </section>
+    <section>
+       <h1>Sobre o <br> Luna Studio Pet</h1>
+       <p>Aqui no Luna Studio Pet, acreditamos que cada <br> pet merece o melhor cuidado, sempre com <br> muito amor, carinho e respeito.</p>
+       <p>Endereço: Rua 25 de Julho, nº 930, sala 08</p>
+       <p>Atendimento: De terça a sábado, com horário agendado.</p>
+       <a herf="#" class="Enviar mensagem">Enviar mensagem</a>
+    </section>
+    <section>
+        <div class="Carinho">
+            <p>Carinho</p>
+            <p>Tratamos cada pet <br> como parte da família.</p>
+        </div>
+        <div class="Segurança">
+            <p>Segurança</p>
+            <p>Ambiente seguro, <br> limpo e monitorado.</p>
+        </div>
+         <div class="Profissionais">
+            <p>Profissionais</p>
+            <p>Especializadas <br> em pets.</p>
+        </div>
+    </section>
+</main>
 
+ <footer>
+   <div class="logo">
+        <img src=logo.png>
+   <p>Cuidamos do seu melhor amigo <br> com amor, atenção e dedicação.</p>
+   <div class="Navegção">
+    <p>Navegação</p>
+     <p>Início</p>
+     <p>Serviços</p>
+     <p>Sobre Nós</p>
+     <p>Contato</p>
+   </div>
+   <div class="Serviços">
+    <p>Serviços</p>
+    <p>Banho</p>
+    <p>Tosa</p>
+    <p>Corte de unhas</p>
+    <p>Hidratação</p>
+   </div>
+   <div class="Contato">
+    <p>Contato</p>
+     <p>(47) 99115-9551</p>
+     <p>Rua 25 de Julho 930 <br> sala 08</p>
+     <p>Ter á Sáb: hora marcada</p>
+     <p>@lunastudiopet</p>
+   </div>
+ </footer>
 
-        <nav id="menu-nav">
-
-            <div class="menu-mobile-topo">
-                <img src="https://cafehaus.com.br/images/web/logo-topo-rodape.png" alt="Logo Cafehaus">
-                <button class="btn-fechar" id="btn-fechar" aria-label="Fechar menu">X</button>
-            </div>
-
-            <a href="#">Unidades</a>
-            <a href="#">Produtos</a>
-            <a href="#">Quem somos</a>
-            <a href="#">Encomendas</a>
-            <a href="#">Pedidos Online</a>
-            <a href="#">Trabalhe Conosco</a>
-        </nav>
-
-        <a href="#" class="btn-whatsapp">Whatsapp</a>
-    </header>
-
-    <script>
-        const btnAbrir = document.getElementById('btn-abrir');
-        const btnFechar = document.getElementById('btn-fechar');
-        const menuNav = document.getElementById('menu-nav');
-
-        btnAbrir.addEventListener('click', () => {
-            menuNav.classList.add('ativo');
-        });
-
-        btnFechar.addEventListener('click', () => {
-            menuNav.classList.remove('ativo');
-        });
-    </script>
-
-    <main>
-        <section class="hero">
-            <div class="hero-conteudo">
-                <br>
-                <h1>O melhor café colonial de Blumenau</h1>
-                <br>
-                <p>No Cafehaus, além do nosso famoso café colonial, você também encontra deliciosas opções de café da
-                    manhã, almoço, tortas, bolos, cucas e salgados.
-                    <br>
-                    <br>
-                    E o melhor: aceitamos encomendas para tornar seus momentos ainda mais especiais!
-                </p>
-                <br>
-                <a href="#unidades">CONSULTAR UNIDADES</a>
-            </div>
-            <div>
-                <br>
-                <img src="https://www.cafehaus.com.br/storage/banners/s3c9R72G8ftUqSA1HoAnj74q4oTrxGnC8aUQhcay.png"
-                    alt="">
-            </div>
-        </section>
-        <section id="unidades" class="py-20 sm:py-20 bg-[#556A49]">
-            <div class="container">
-                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
-                    <div class="bg-[#415436] rounded-xl p-14">
-                        <h3 class="text-[#F0D283] text-3xl font-bold">unidade Centro</h3>
-                        <div class="my-9">
-                            <img src="https://cafehaus.com.br/storage/unidades/duain8ZKqyGY1G6JUt7slqXWMjwp6LCjRoXyTAGS.png"
-                                class="w-[90%] rounded-2xl" alt>
-                        </div>
-                        <div class="text-white font-semibold">
-                            <div class="flex flex-col gap-5">
-                                <div class="flex gap-3">
-                                    <img src="https://cafehaus.com.br/images/web/icons/icon-relogio.png"
-                                        class="w-[24px] h-[24px]">
-                                    <div class="text-xs">
-                                        <span class="mb-2 block">Segunda a Sábado das 9hs às 19hs e Domingo das 15hs às
-                                            18hs</span>
-                                        <span class="mb-2 block">Almoço Segunda a Sábado das 11hs às 14hs</span>
-                                        <span class="block">Café Colonial das 15hs às 19hs</span>
-                                        
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-    </main>
-</body>
 
 </html>
